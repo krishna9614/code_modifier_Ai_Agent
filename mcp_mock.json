@@ -1,0 +1,19 @@
+{
+    "mcpServers": {
+      "code-analyzer": {
+        "command": "python",
+        "args": [
+          "/Users/krishna/Desktop/llms/ai-agent-workshop/llm_mcp.py"
+        ]
+      },
+      "code-modifier": {
+        "command": "python",
+        "args": [
+          "/Users/krishna/Desktop/llms/ai-agent-workshop/code_modifier_mcp.py"
+        ],
+        "env": {
+          "PYTHONUNBUFFERED": "1"
+        }
+      }
+    }
+  }
